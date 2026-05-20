@@ -1,0 +1,329 @@
+
+Host: dynamic-oit-ip4-wifirestricted01-10-17-233-61.princeton.edu
+
+Timers On : Thu Sep  4 11:58:53 2025
+Timers Off: Thu Sep  4 11:58:55 2025
+
+Wall Time:        2.16 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+Total PK formation time             :      0.000u      0.017s      0.015w      1 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.009w      3 calls
+HF: Form core H                     :      0.000u      0.000s      0.001w      1 calls
+HF: Form S/X                        :      0.017u      0.000s      0.004w      1 calls
+HF: Guess                           :      0.000u      0.000s      0.012w      1 calls
+SAD Guess                           :      0.000u      0.000s      0.011w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+JK: D                               :      0.000u      0.000s      0.000w      9 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w      9 calls
+JK: JK                              :      0.000u      0.000s      0.001w      9 calls
+PK computes JK                      :      0.000u      0.000s      0.001w      9 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.350u      0.117s      1.320w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.002w      8 calls
+
+--------------------------------------------------------------------------------------
+Total PK formation time             :      0.000u      0.017s      0.015w      1 calls
+| Libint2ERI::Libint2ERI            :      0.000u      0.000s      0.007w      2 calls
+HF: Form core H                     :      0.000u      0.000s      0.001w      1 calls
+HF: Form S/X                        :      0.017u      0.000s      0.004w      1 calls
+HF: Guess                           :      0.000u      0.000s      0.012w      1 calls
+| SAD Guess                         :      0.000u      0.000s      0.011w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+| JK: D                             :      0.000u      0.000s      0.000w      9 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w      9 calls
+| JK: JK                            :      0.000u      0.000s      0.001w      9 calls
+| | PK computes JK                  :      0.000u      0.000s      0.001w      9 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.350u      0.117s      1.320w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.002w      8 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.002w      1 calls
+
+**************************************************************************************
+
+Host: dynamic-oit-ip4-wifirestricted01-10-17-233-61.princeton.edu
+
+Timers On : Thu Sep  4 11:59:07 2025
+Timers Off: Thu Sep  4 11:59:08 2025
+
+Wall Time:        0.94 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+Total PK formation time             :      0.017u      0.000s      0.012w      1 calls
+Libint2ERI::Libint2ERI              :      0.017u      0.000s      0.006w      3 calls
+HF: Form core H                     :      0.000u      0.000s      0.000w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.017s      0.010w      1 calls
+SAD Guess                           :      0.017u      0.017s      0.010w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+JK: D                               :      0.000u      0.000s      0.000w      9 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w      9 calls
+JK: JK                              :      0.000u      0.000s      0.001w      9 calls
+PK computes JK                      :      0.000u      0.000s      0.001w      9 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.267u      0.050s      0.282w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+
+--------------------------------------------------------------------------------------
+Total PK formation time             :      0.017u      0.000s      0.012w      1 calls
+| Libint2ERI::Libint2ERI            :      0.017u      0.000s      0.005w      2 calls
+HF: Form core H                     :      0.000u      0.000s      0.000w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.017s      0.010w      1 calls
+| SAD Guess                         :      0.017u      0.017s      0.010w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+| JK: D                             :      0.000u      0.000s      0.000w      9 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w      9 calls
+| JK: JK                            :      0.000u      0.000s      0.001w      9 calls
+| | PK computes JK                  :      0.000u      0.000s      0.001w      9 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.267u      0.050s      0.282w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.001w      1 calls
+
+**************************************************************************************
+
+Host: dynamic-oit-ip4-wifirestricted01-10-17-233-61.princeton.edu
+
+Timers On : Thu Sep  4 11:59:22 2025
+Timers Off: Thu Sep  4 11:59:22 2025
+
+Wall Time:        0.92 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+Total PK formation time             :      0.017u      0.000s      0.011w      1 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.006w      3 calls
+HF: Form core H                     :      0.000u      0.017s      0.000w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.010w      1 calls
+SAD Guess                           :      0.017u      0.000s      0.009w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+JK: D                               :      0.000u      0.000s      0.000w      9 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w      9 calls
+JK: JK                              :      0.000u      0.000s      0.001w      9 calls
+PK computes JK                      :      0.000u      0.000s      0.001w      9 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.250u      0.067s      0.295w      8 calls
+HF: Form C                          :      0.017u      0.000s      0.001w      8 calls
+
+--------------------------------------------------------------------------------------
+Total PK formation time             :      0.017u      0.000s      0.011w      1 calls
+| Libint2ERI::Libint2ERI            :      0.000u      0.000s      0.004w      2 calls
+HF: Form core H                     :      0.000u      0.017s      0.000w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.010w      1 calls
+| SAD Guess                         :      0.017u      0.000s      0.009w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+| JK: D                             :      0.000u      0.000s      0.000w      9 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w      9 calls
+| JK: JK                            :      0.000u      0.000s      0.001w      9 calls
+| | PK computes JK                  :      0.000u      0.000s      0.001w      9 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.250u      0.067s      0.295w      8 calls
+HF: Form C                          :      0.017u      0.000s      0.001w      8 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.002w      1 calls
+
+**************************************************************************************
+
+Host: dynamic-oit-ip4-wifirestricted01-10-17-233-61.princeton.edu
+
+Timers On : Thu Sep  4 11:59:33 2025
+Timers Off: Thu Sep  4 11:59:34 2025
+
+Wall Time:        0.84 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+Total PK formation time             :      0.017u      0.000s      0.012w      1 calls
+Libint2ERI::Libint2ERI              :      0.017u      0.000s      0.006w      3 calls
+HF: Form core H                     :      0.000u      0.000s      0.000w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.011w      1 calls
+SAD Guess                           :      0.017u      0.000s      0.011w      1 calls
+HF: Form G                          :      0.017u      0.000s      0.001w      9 calls
+JK: D                               :      0.000u      0.000s      0.000w      9 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w      9 calls
+JK: JK                              :      0.017u      0.000s      0.001w      9 calls
+PK computes JK                      :      0.017u      0.000s      0.001w      9 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.250u      0.067s      0.268w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+
+--------------------------------------------------------------------------------------
+Total PK formation time             :      0.017u      0.000s      0.012w      1 calls
+| Libint2ERI::Libint2ERI            :      0.017u      0.000s      0.005w      2 calls
+HF: Form core H                     :      0.000u      0.000s      0.000w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.011w      1 calls
+| SAD Guess                         :      0.017u      0.000s      0.011w      1 calls
+HF: Form G                          :      0.017u      0.000s      0.001w      9 calls
+| JK: D                             :      0.000u      0.000s      0.000w      9 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w      9 calls
+| JK: JK                            :      0.017u      0.000s      0.001w      9 calls
+| | PK computes JK                  :      0.017u      0.000s      0.001w      9 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.250u      0.067s      0.268w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.002w      1 calls
+
+**************************************************************************************
+
+Host: SMGMBP.local
+
+Timers On : Wed Oct 15 23:55:26 2025
+Timers Off: Wed Oct 15 23:55:32 2025
+
+Wall Time:        6.28 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+Total PK formation time             :      0.017u      0.000s      0.021w      1 calls
+Libint2ERI::Libint2ERI              :      0.017u      0.000s      0.015w      3 calls
+HF: Form core H                     :      0.000u      0.000s      0.002w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.001w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.016w      1 calls
+SAD Guess                           :      0.017u      0.000s      0.015w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+JK: D                               :      0.000u      0.000s      0.000w      9 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w      9 calls
+JK: JK                              :      0.000u      0.000s      0.001w      9 calls
+PK computes JK                      :      0.000u      0.000s      0.001w      9 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.433u      0.117s      1.007w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+
+--------------------------------------------------------------------------------------
+Total PK formation time             :      0.017u      0.000s      0.021w      1 calls
+| Libint2ERI::Libint2ERI            :      0.000u      0.000s      0.014w      2 calls
+HF: Form core H                     :      0.000u      0.000s      0.002w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.001w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.016w      1 calls
+| SAD Guess                         :      0.017u      0.000s      0.015w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+| JK: D                             :      0.000u      0.000s      0.000w      9 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w      9 calls
+| JK: JK                            :      0.000u      0.000s      0.001w      9 calls
+| | PK computes JK                  :      0.000u      0.000s      0.001w      9 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.433u      0.117s      1.007w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+Libint2ERI::Libint2ERI              :      0.017u      0.000s      0.001w      1 calls
+
+**************************************************************************************
+
+Host: SMGMBP.local
+
+Timers On : Wed Oct 15 23:55:37 2025
+Timers Off: Wed Oct 15 23:55:38 2025
+
+Wall Time:        0.63 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+Total PK formation time             :      0.017u      0.000s      0.011w      1 calls
+Libint2ERI::Libint2ERI              :      0.017u      0.000s      0.005w      3 calls
+HF: Form core H                     :      0.000u      0.017s      0.001w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.009w      1 calls
+SAD Guess                           :      0.017u      0.000s      0.009w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+JK: D                               :      0.000u      0.000s      0.000w      9 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w      9 calls
+JK: JK                              :      0.000u      0.000s      0.001w      9 calls
+PK computes JK                      :      0.000u      0.000s      0.000w      9 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.283u      0.033s      0.183w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+
+--------------------------------------------------------------------------------------
+Total PK formation time             :      0.017u      0.000s      0.011w      1 calls
+| Libint2ERI::Libint2ERI            :      0.017u      0.000s      0.004w      2 calls
+HF: Form core H                     :      0.000u      0.017s      0.001w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.017u      0.000s      0.009w      1 calls
+| SAD Guess                         :      0.017u      0.000s      0.009w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+| JK: D                             :      0.000u      0.000s      0.000w      9 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w      9 calls
+| JK: JK                            :      0.000u      0.000s      0.001w      9 calls
+| | PK computes JK                  :      0.000u      0.000s      0.000w      9 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.283u      0.033s      0.183w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.001w      1 calls
+
+**************************************************************************************
+
+Host: SMGMBP.local
+
+Timers On : Wed Oct 15 23:55:49 2025
+Timers Off: Wed Oct 15 23:55:50 2025
+
+Wall Time:        0.75 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+Total PK formation time             :      0.017u      0.017s      0.011w      1 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.017s      0.005w      3 calls
+HF: Form core H                     :      0.000u      0.000s      0.001w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.000u      0.000s      0.009w      1 calls
+SAD Guess                           :      0.000u      0.000s      0.009w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+JK: D                               :      0.000u      0.000s      0.000w      9 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w      9 calls
+JK: JK                              :      0.000u      0.000s      0.001w      9 calls
+PK computes JK                      :      0.000u      0.000s      0.001w      9 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.267u      0.033s      0.183w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+
+--------------------------------------------------------------------------------------
+Total PK formation time             :      0.017u      0.017s      0.011w      1 calls
+| Libint2ERI::Libint2ERI            :      0.000u      0.017s      0.004w      2 calls
+HF: Form core H                     :      0.000u      0.000s      0.001w      1 calls
+HF: Form S/X                        :      0.000u      0.000s      0.000w      1 calls
+HF: Guess                           :      0.000u      0.000s      0.009w      1 calls
+| SAD Guess                         :      0.000u      0.000s      0.009w      1 calls
+HF: Form G                          :      0.000u      0.000s      0.001w      9 calls
+| JK: D                             :      0.000u      0.000s      0.000w      9 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w      9 calls
+| JK: JK                            :      0.000u      0.000s      0.001w      9 calls
+| | PK computes JK                  :      0.000u      0.000s      0.001w      9 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w      9 calls
+HF: Form F                          :      0.000u      0.000s      0.000w      9 calls
+HF: Form D                          :      0.000u      0.000s      0.000w      9 calls
+HF: DIIS                            :      0.267u      0.033s      0.183w      8 calls
+HF: Form C                          :      0.000u      0.000s      0.001w      8 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.001w      1 calls
+
+**************************************************************************************

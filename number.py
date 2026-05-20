@@ -184,7 +184,7 @@ for SCF_ITER in range(50):
       + nuc_bilinear \
       + phe \
       - ebilinear
-
+  print(2*phe,ebilinear)
   Fp = A.dot(F).dot(A)
   e,C2 = np.linalg.eigh(Fp)
   C = A.dot(C2)
